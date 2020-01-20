@@ -1,5 +1,6 @@
 현재는 대회 및 작품 수정, 삭제기능 진행중.
 
+
 다만 대회 정보 수정시 TypeError: Cannot read property 'username' of undefined
 in (cmanager-public/frontend/src/containers/write/WriteActionButtonsContainer.js:66)
 
@@ -12,6 +13,7 @@ in (cmanager-public/frontend/src/containers/write/WriteActionButtonsContainer.js
   69 |     console.log(postError);
 
 결과는 제대로 반영 되긴함.
+
 
 +로그인 정보가 달라도(혹은 로그인 하지 않아도) 수정, 삭제 버튼이 보이고, 클릭도 가능한 버그.
 다만 계정 정보가 정확히 일치할 때에만 정상적으로 반영이 되고, 그 외에는 반응 없음.
